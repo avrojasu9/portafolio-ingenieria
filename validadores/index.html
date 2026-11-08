@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="description" content="Vitrina técnica interactiva con dos demostraciones independientes de aseguramiento de calidad de datos geoespaciales y operaciones de campo. Datos sintéticos." />
+<title>Laboratorio GeoDatos | Portafolio técnico interactivo</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" aria-label="Navegación del portafolio">
+    <div class="brand"><span class="brandmark" aria-hidden="true">⬡</span><div><strong>GeoData<span class="brand-accent">/Lab</span></strong><small>PORTAFOLIO TÉCNICO</small></div></div>
+    <div class="side-label">EXPLORAR</div>
+    <nav class="side-nav" id="nav">
+      <button type="button" class="side-link active" data-view="overview"><span class="nav-icon">◈</span> Visión general</button>
+      <button type="button" class="side-link" data-view="internal"><span class="nav-icon">◇</span> Auditoría de calidad <span class="side-count" id="count-internal">—</span></button>
+      <button type="button" class="side-link" data-view="field"><span class="nav-icon">⌖</span> Gestión de campo <span class="side-count" id="count-field">—</span></button>
+      <button type="button" class="side-link" data-view="studio"><span class="nav-icon">▧</span> Interfaz conceptual</button>
+      <button type="button" class="side-link" data-view="architecture"><span class="nav-icon">⌘</span> Diseño y capacidades</button>
+      <button type="button" class="side-link" data-view="evidence"><span class="nav-icon">▣</span> Alcance de la demostración</button>
+    </nav>
+    <div class="side-label">DEMOSTRACIONES</div>
+    <nav class="side-nav">
+      <button type="button" class="side-link" data-view="demo-internal"><span class="nav-icon">▤</span> Probar auditoría <span class="tinydot active-dot"></span></button>
+      <button type="button" class="side-link" data-view="demo-field"><span class="nav-icon">▦</span> Probar campo <span class="tinydot active-dot"></span></button>
+    </nav>
+    <div class="sidebar-footer"><div class="footer-pill"><span class="pulse"></span> Laboratorio independiente</div><p>Diseño original · muestras sintéticas · sin sistemas ni datos de empleadores</p><div class="footer-build">Portfolio Studio v1.0</div></div>
+  </aside>
+  <div class="main-shell">
+    <header class="topbar"><div class="breadcrumbs"><span>PORTAFOLIO</span><span class="chev">/</span><strong id="current-view-label">Visión general</strong></div><div class="top-actions"><span class="small-caps">MODO DEMOSTRACIÓN</span><button id="download-summary" class="btn btn-quiet" type="button">↓ Exportar ficha</button></div></header>
+    <main id="main" tabindex="-1">
+      <section id="overview" class="view active">
+        <div class="hero"><div class="eyebrow"><span class="line"></span> INGENIERÍA DE DATOS · AUTOMATIZACIÓN · SIG</div><div class="author-line"><span>ANGIE VIVIANA ROJAS URUEÑA</span><small>PORTAFOLIO DE DESARROLLO Y DISEÑO TÉCNICO</small></div><div class="hero-grid"><div><h1>Portafolio de demostración de<br><em>soluciones en ingeniería.</em></h1><p>Explorador de capacidades de desarrollo de software, aseguramiento de calidad de datos y coordinación de operaciones geográficas. Dos laboratorios independientes ilustran dominios de trabajo sin divulgar sistemas ni información protegidos.</p><div class="hero-actions"><button class="btn btn-primary" type="button" data-go="internal">Explorar capacidades <span>↗</span></button><button class="btn btn-outline" type="button" data-go="studio">Ver interfaz de producto <span>→</span></button></div></div><div class="hero-visual" aria-hidden="true"><svg viewBox="0 0 360 280"><defs><linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72e4c3"/><stop offset="1" stop-color="#5c84fb"/></linearGradient></defs><g opacity=".25" stroke="#89b7c9" stroke-width=".9"><path d="M0 30H360M0 80H360M0 130H360M0 180H360M0 230H360M40 0V280M100 0V280M160 0V280M220 0V280M280 0V280M340 0V280"/></g><g fill="none" stroke="url(#glow)" stroke-width="2.5"><path d="M54 195 103 68 180 38 279 82 317 182 243 230 128 219Z"/><path d="M103 68 171 149 279 82M171 149 243 230 317 182M54 195 171 149M180 38 171 149"/></g><g fill="#142839" stroke="#b1e9ec" stroke-width="2"><circle cx="54" cy="195" r="8"/><circle cx="103" cy="68" r="8"/><circle cx="180" cy="38" r="8"/><circle cx="279" cy="82" r="8"/><circle cx="317" cy="182" r="8"/><circle cx="243" cy="230" r="8"/><circle cx="128" cy="219" r="8"/><circle cx="171" cy="149" r="13"/></g><g fill="#9fead3"><circle cx="171" cy="149" r="4"/></g><rect x="210" y="130" rx="7" width="105" height="42" fill="#132d3c" stroke="#355f70"/><text x="224" y="147" fill="#91daca" font-size="9" font-family="monospace">QA ENGINE</text><text x="224" y="162" fill="#e4f1f1" font-size="11" font-family="monospace">SAMPLE: READY</text></svg><div class="floating-code"><span>VALIDATION / 01</span><strong>{ status: "demo" }</strong><small>sin datos de producción</small></div></div></div></div>
+        <div class="stat-row"><div class="stat"><div class="stat-number" id="total-modules">32</div><div class="stat-title">Capacidades ilustradas</div><div class="stat-note">Catálogo, no funciones desarrolladas</div></div><div class="stat"><div class="stat-number">02</div><div class="stat-title">Pruebas ejecutables</div><div class="stat-note">Validaciones originales en navegador</div></div><div class="stat"><div class="stat-number">100%</div><div class="stat-title">Datos inventados</div><div class="stat-note">Sin registros catastrales reales</div></div><div class="stat"><div class="stat-number">00</div><div class="stat-title">Dependencias online</div><div class="stat-note">Archivo HTML autónomo</div></div></div>
+        <div class="section-heading"><div><div class="overline">01 / LÍNEAS DE TRABAJO</div><h2>Dos áreas de especialización</h2><p>Una misma base de habilidades; distintos usuarios, objetivos y entregables.</p></div></div>
+        <div class="suite-grid"><button class="suite-card" data-go="internal" type="button"><div class="suite-top"><span class="suite-icon mint">◇</span><span class="suite-arrow">↗</span></div><span class="overline">SUITE A · AUDITORÍA DE DATOS</span><h3>Calidad geoespacial</h3><p>Explora un catálogo de controles de integridad, reglas de datos, análisis espacial, normalización, conciliación de fuentes e informes técnicos.</p><div class="suite-tags"><span>Python</span><span>QGIS</span><span>GeoPackage</span><span>Excel</span></div><div class="suite-foot"><strong id="suite-internal-size">— módulos</strong><span>Ver catálogo →</span></div></button><button class="suite-card" data-go="field" type="button"><div class="suite-top"><span class="suite-icon blue">⌖</span><span class="suite-arrow">↗</span></div><span class="overline">SUITE B · OPERACIÓN EN CAMPO</span><h3>Gestión de equipos</h3><p>Explora asignación de actividades, completitud, seguimiento, control de evidencias, indicadores por equipo y registro de correcciones.</p><div class="suite-tags"><span>Python</span><span>GIS</span><span>CSV</span><span>Dashboards</span></div><div class="suite-foot"><strong id="suite-field-size">— módulos</strong><span>Ver catálogo →</span></div></button></div>
+        <div class="note-strip"><span class="note-symbol">i</span><p><strong>Cómo leer este portafolio:</strong> el catálogo muestra problemas que pueden abordarse técnicamente y competencias que se desean evidenciar; <strong>no implica que todos sus módulos estén implementados en esta demostración.</strong> Solo las dos pruebas identificadas como «Ejecutable» procesan datos ficticios realmente. No reproduce las herramientas de ningún empleador.</p></div>
+      </section>
+      <section id="internal" class="view"></section>
+      <section id="field" class="view"></section>
+      <section id="studio" class="view"></section>
+      <section id="architecture" class="view"></section>
+      <section id="evidence" class="view"></section>
+      <section id="demo-internal" class="view"></section>
+      <section id="demo-field" class="view"></section>
+    </main>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

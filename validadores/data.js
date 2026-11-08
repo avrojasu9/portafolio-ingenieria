@@ -1,0 +1,45 @@
+/* Este catálogo se redactó desde cero como una muestra de competencias generales.
+   No contiene reglas, modelos de datos, pantallas ni información del software de ningún empleador.
+   Los módulos con status:'spec' son ESPECIFICACIONES CONCEPTUALES, no botones implementados. */
+const suites = {
+ internal:{label:'Auditoría de calidad',long:'Auditoría y control de calidad de información geoespacial',code:'GQA',accent:'green',summary:'Exploración de capacidades de ingeniería de calidad: entradas, consistencia, análisis, excepciones y evidencia de resultados.',technologies:['Python','PyQGIS (experiencia)','GeoPackage','SQL','Excel','Automatización'],sample:'demo-internal'},
+ field:{label:'Gestión de campo',long:'Seguimiento y aseguramiento de calidad de operaciones de campo',code:'FQA',accent:'blue',summary:'Exploración de capacidades de coordinación digital: cargas, asignaciones, completitud, incidencias y seguimiento.',technologies:['Python','GIS','Tablas estructuradas','Dashboards','Reportes'],sample:'demo-field'}
+};
+const catalog = [
+// Auditoría geoespacial
+['internal','Entrada de datos','Inventario de fuentes','Identificar archivos disponibles, formatos, campos y condiciones mínimas de lectura.','Archivos ficticios de distintos formatos','Inventario normalizado, tipos y advertencias','Gestión de entradas y metadatos','spec'],
+['internal','Entrada de datos','Normalización de atributos','Proponer una transformación reproducible de atributos con control de tipos y valores faltantes.','Tabla genérica con inconsistencias','Datos normalizados y resumen de cambios','ETL, tipado, transformaciones','spec'],
+['internal','Entrada de datos','Comprobación de estructura','Examinar la existencia y compatibilidad de nombres de columnas y tipos de datos.','Esquema declarativo de ejemplo','Matriz de estructura y diferencias','Esquemas, pruebas de datos','spec'],
+['internal','Entrada de datos','Preparación de lotes','Agrupar conjuntos independientes y documentar entradas y salidas de una ejecución.','Lista de archivos sintéticos','Cola de lotes y registro de ejecución','Orquestación por lotes','spec'],
+['internal','Consistencia de datos','Auditoría de atributos','Evaluar campos obligatorios, identificadores repetidos y áreas no positivas en registros ficticios.','Objetos JSON inventados','Resultados por regla y por registro','JavaScript autónomo: prueba funcional','demo'],
+['internal','Consistencia de datos','Duplicidad de registros','Diseñar controles genéricos para detectar identificadores repetidos o coincidencias sospechosas.','Tabla con identificadores de ejemplo','Reporte de posibles duplicados','SQL, índices, unicidad','spec'],
+['internal','Consistencia de datos','Integridad entre conjuntos','Evaluar referencias entre tablas sin divulgar esquemas operativos.','Dos conjuntos relacionados genéricos','Referencias faltantes y huérfanas','Integridad referencial','spec'],
+['internal','Consistencia de datos','Cobertura de valores','Inspeccionar nulos, valores inesperados y distribución de categorías.','Atributos no sensibles','Resumen de completitud y anomalías','Perfilamiento de datos','spec'],
+['internal','Consistencia de datos','Reglas parametrizables','Modelar criterios de validación configurables y versionables.','Configuración genérica de pruebas','Registro de reglas habilitadas y resultados','Configuración y pruebas','spec'],
+['internal','Análisis espacial','Geometrías válidas','Describir una estrategia de comprobación de geometría y errores espaciales comunes.','Polígonos sintéticos','Casos inválidos y orientaciones de reparación','QGIS, bibliotecas espaciales','spec'],
+['internal','Análisis espacial','Consistencia de superficies','Comparar medidas y detectar variaciones anómalas a partir de umbrales públicos de ejemplo.','Geometría y atributos inventados','Diferencias y candidatos para revisión','Análisis espacial y métricas','spec'],
+['internal','Análisis espacial','Cruces espaciales','Plantear validaciones generales de pertenencia, intersección y proximidad.','Capas geométricas de prueba','Tabla de relaciones espaciales','Predicados geométricos','spec'],
+['internal','Gestión de calidad','Conciliación de versiones','Comparar dos instantáneas de un conjunto de datos para detectar cambios.','Dos versiones sintéticas','Altas, bajas y modificaciones','Comparación estructurada','spec'],
+['internal','Gestión de calidad','Revisión de evidencias','Proponer controles de existencia y clasificación de archivos adjuntos.','Archivos de ejemplo no personales','Matriz de evidencia disponible','Validación de metadatos','spec'],
+['internal','Gestión de calidad','Correcciones supervisadas','Especificar un proceso seguro de vista previa, confirmación y reversión de cambios.','Registros ficticios marcados','Propuesta de corrección auditable','Transacciones y control de cambios','spec'],
+['internal','Gestión de calidad','Análisis de excepciones','Clasificar inconsistencias por tipo, impacto y estado para revisión humana.','Resultados sintéticos de auditoría','Bandeja de excepciones','Priorización y calidad','spec'],
+['internal','Entregables y trazabilidad','Reportes multiformato','Diseñar exportaciones legibles para analistas y responsables de proceso.','Resultados de reglas','CSV/HTML/JSON y resumen visual','Reportes y visualización','spec'],
+['internal','Entregables y trazabilidad','Trazabilidad de ejecuciones','Describir registro de hora, conjunto evaluado, controles usados y métricas.','Metadatos ficticios','Bitácora de auditoría','Logging y observabilidad','spec'],
+// Operación de campo
+['field','Planificación','Panel de asignaciones','Evaluar responsables, tareas y registros de visitas sobre una muestra inventada.','Objetos JSON ficticios','Alertas y pendientes por equipo','JavaScript autónomo: prueba funcional','demo'],
+['field','Planificación','Distribución de tareas','Ilustrar una asignación inicial basada en disponibilidad y carga de trabajo.','Colaboradores y zonas inventadas','Propuesta de reparto','Optimización simple','spec'],
+['field','Planificación','Seguimiento de estados','Modelar estados consistentes de entrega y revisión por elemento.','Tareas ficticias','Tablero de avance','Máquinas de estado','spec'],
+['field','Planificación','Cobertura geográfica','Visualizar una distribución sintética de actividades por zona.','Puntos y polígonos inventados','Cobertura temática','Cartografía y dashboards','spec'],
+['field','Revisión de captura','Completitud de formularios','Describir controles de presencia de campos y coherencia general de formularios.','Registros de captura ficticios','Lista de pendientes','Calidad de captura','spec'],
+['field','Revisión de captura','Consistencia temporal','Evaluar secuencias de fechas, revisiones y estados.','Fechas de ejemplo','Advertencias cronológicas','Validación temporal','spec'],
+['field','Revisión de captura','Evidencia disponible','Diseñar revisión de archivos adjuntos ficticios asociados a una tarea.','Nombres simulados de adjuntos','Matriz de evidencias','Verificación documental','spec'],
+['field','Revisión de captura','Control espacial básico','Plantear contraste entre puntos registrados y cobertura permitida con límites ficticios.','Coordenadas sintéticas','Alertas de localización','Análisis espacial','spec'],
+['field','Revisión de captura','Consistencia de registros','Clasificar duplicidad, omisiones y datos inesperados en tareas.','Tabla artificial de trabajo','Alertas por registro','Perfilamiento de datos','spec'],
+['field','Gestión de incidencias','Bandeja de observaciones','Organizar hallazgos y responsables de revisión sin detalles operativos reales.','Incidencias ficticias','Cola de revisión','Diseño de flujos','spec'],
+['field','Gestión de incidencias','Cambios en lote con vista previa','Diseñar previsualización, selección de registros y control de operaciones masivas.','Conjunto de tareas de ejemplo','Plan de cambios reversible','Automatización segura','spec'],
+['field','Gestión de incidencias','Registro de correcciones','Rastrear revisiones y evidencia de resolución de hallazgos.','Eventos simulados','Histórico de ajustes','Bitácoras y auditoría','spec'],
+['field','Gestión de incidencias','Gestión de entregas','Especificar estados para entregas parciales y verificaciones de recepción.','Lotes ficticios','Estado por paquete','Control operativo','spec'],
+['field','Seguimiento','Indicadores por equipo','Resumir tareas, pendientes, estados y hallazgos por rol.','Asignaciones sintéticas','Resumen comparativo','KPIs y visualización','spec'],
+['field','Seguimiento','Alertas por prioridad','Agrupar pendientes según criterios generales de antigüedad o severidad.','Hallazgos ficticios','Bandeja priorizada','Priorización','spec'],
+['field','Seguimiento','Resumen para coordinación','Preparar una vista ejecutiva de estado, calidad y siguientes acciones.','Registros procesados','Informe de seguimiento','Reportes y comunicación','spec']
+].map((r,i)=>({id:`${suites[r[0]].code}-${String(i+1).padStart(3,'0')}`,suite:r[0],group:r[1],title:r[2],description:r[3],input:r[4],output:r[5],tech:r[6],status:r[7]}));

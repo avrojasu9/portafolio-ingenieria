@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="PixelForge: editor de fotos y collages local, con plantillas, capas, filtros, recorte y herramientas con IA sin subir tus imágenes." />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="PixelForge" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180.png" />
+    <title>PixelForge - Fotos y vídeo</title>
+    <style>
+      html, body { margin: 0; background: #0a0a0a; color: #e7e7ea; }
+      #boot { position: fixed; inset: 0; display: grid; place-items: center; font: 500 15px/1.5 -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif; }
+      #boot div { text-align: center; }
+      #boot span { display: block; margin-top: 10px; color: #7c3aed; letter-spacing: .18em; font-size: 11px; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-Bxn5BNq9.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/state-C9nvfjfV.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-CmVtA3bF.js">
+    <link rel="modulepreload" crossorigin href="./assets/storage-Dob3nYDb.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BoljX7l9.css">
+  <link rel="stylesheet" href="./collage/collage.css" />
+  <link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./video-plus/video-plus.css"></head>
+  <body>
+    <div id="root"></div>
+    <div id="boot"><div>PixelForge<span>EDITOR DE FOTOS</span></div></div>
+    <div id="runtime-hint" style="position:fixed;left:16px;bottom:16px;z-index:9999;max-width:360px;background:rgba(15,18,24,.82);border:1px solid rgba(137,225,205,.35);backdrop-filter:blur(10px);padding:12px 14px;border-radius:14px;font:500 12px/1.45 Inter,system-ui,sans-serif;color:#e8faf8;display:none"><strong style="display:block;margin-bottom:5px;color:#9be8da">Sugerencia de uso</strong><span>Para la mejor experiencia, abre PixelForge desde <code>INICIAR_EN_WINDOWS.bat</code> o publícalo en GitHub Pages.</span></div>
+
+      <div id="pfc-root" hidden aria-hidden="true"></div>
+    <script defer src="./collage/collage.js"></script>
+  <script defer src="./video-plus/video-plus.js"></script><script>
+if (location.protocol === 'file:') {
+  const hint = document.getElementById('runtime-hint');
+  if (hint) hint.style.display = 'block';
+}
+</script></body>
+</html>

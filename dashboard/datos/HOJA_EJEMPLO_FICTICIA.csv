@@ -1,0 +1,148 @@
+﻿id,fecha,municipio,latitud,longitud,equipo,estado,calidad,documentos,incidencias,categoria
+DEM-0001,2026-03-01,Bogotá,4.71100,-74.07210,Equipo Aurora,Completado,77,Completa,1,Inspección
+DEM-0002,2026-04-08,Inzá,2.55060,-76.06470,Equipo Prisma,En revisión,95,Parcial,0,Inspección
+DEM-0003,2026-05-15,Popayán,2.44480,-76.61470,Equipo Horizonte,Pendiente,67,Pendiente,1,Inspección
+DEM-0004,2026-06-22,Garagoa,5.08200,-73.36500,Equipo Nexo,Completado,88,Completa,1,Seguimiento
+DEM-0005,2026-07-02,Tunja,5.53530,-73.36780,Equipo Aurora,Completado,77,Parcial,0,Seguimiento
+DEM-0006,2026-08-09,Bucaramanga,7.11930,-73.12270,Equipo Aurora,Completado,86,Pendiente,0,Seguimiento
+DEM-0007,2026-09-16,Barrancabermeja,7.06530,-73.85470,Equipo Prisma,En revisión,88,Completa,0,Documentación
+DEM-0008,2026-10-23,Bogotá,4.71100,-74.07210,Equipo Horizonte,En revisión,99,Pendiente,1,Documentación
+DEM-0009,2026-03-03,Inzá,2.55060,-76.06470,Equipo Nexo,Pendiente,73,Completa,1,Documentación
+DEM-0010,2026-04-10,Popayán,2.44480,-76.61470,Equipo Aurora,Completado,93,Parcial,1,Verificación
+DEM-0011,2026-05-17,Garagoa,5.08200,-73.36500,Equipo Aurora,Completado,86,Pendiente,0,Verificación
+DEM-0012,2026-06-24,Tunja,5.53530,-73.36780,Equipo Prisma,Completado,89,Completa,1,Verificación
+DEM-0013,2026-07-04,Bucaramanga,7.11930,-73.12270,Equipo Horizonte,En revisión,70,Parcial,2,Inspección
+DEM-0014,2026-08-11,Barrancabermeja,7.06530,-73.85470,Equipo Nexo,Pendiente,77,Pendiente,3,Inspección
+DEM-0015,2026-09-18,Bogotá,4.71100,-74.07210,Equipo Aurora,Pendiente,96,Parcial,0,Inspección
+DEM-0016,2026-10-25,Inzá,2.55060,-76.06470,Equipo Aurora,Completado,91,Pendiente,0,Seguimiento
+DEM-0017,2026-03-05,Popayán,2.44480,-76.61470,Equipo Prisma,Completado,91,Completa,0,Seguimiento
+DEM-0018,2026-04-12,Garagoa,5.08200,-73.36500,Equipo Horizonte,Completado,81,Parcial,3,Seguimiento
+DEM-0019,2026-05-19,Tunja,5.53530,-73.36780,Equipo Nexo,En revisión,89,Pendiente,0,Documentación
+DEM-0020,2026-06-26,Bucaramanga,7.11930,-73.12270,Equipo Aurora,Pendiente,78,Completa,2,Documentación
+DEM-0021,2026-07-06,Barrancabermeja,7.06530,-73.85470,Equipo Aurora,Completado,99,Parcial,0,Documentación
+DEM-0022,2026-08-13,Bogotá,4.71100,-74.07210,Equipo Prisma,Completado,86,Completa,1,Verificación
+DEM-0023,2026-09-20,Inzá,2.55060,-76.06470,Equipo Horizonte,Completado,89,Parcial,0,Verificación
+DEM-0024,2026-10-27,Popayán,2.44480,-76.61470,Equipo Nexo,Completado,97,Pendiente,0,Verificación
+DEM-0025,2026-03-07,Garagoa,5.08200,-73.36500,Equipo Aurora,En revisión,85,Completa,0,Inspección
+DEM-0026,2026-04-14,Tunja,5.53530,-73.36780,Equipo Aurora,Pendiente,81,Parcial,0,Inspección
+DEM-0027,2026-05-21,Bucaramanga,7.11930,-73.12270,Equipo Prisma,Completado,75,Pendiente,3,Inspección
+DEM-0028,2026-06-01,Barrancabermeja,7.06530,-73.85470,Equipo Horizonte,Completado,84,Completa,3,Seguimiento
+DEM-0029,2026-07-08,Bogotá,4.71100,-74.07210,Equipo Nexo,Completado,97,Pendiente,1,Seguimiento
+DEM-0030,2026-08-15,Inzá,2.55060,-76.06470,Equipo Aurora,Completado,67,Completa,0,Seguimiento
+DEM-0031,2026-09-22,Popayán,2.44480,-76.61470,Equipo Aurora,En revisión,77,Parcial,0,Documentación
+DEM-0032,2026-10-02,Garagoa,5.08200,-73.36500,Equipo Prisma,Pendiente,92,Pendiente,1,Documentación
+DEM-0033,2026-03-09,Tunja,5.53530,-73.36780,Equipo Horizonte,Completado,95,Completa,3,Documentación
+DEM-0034,2026-04-16,Bucaramanga,7.11930,-73.12270,Equipo Nexo,Completado,95,Parcial,0,Verificación
+DEM-0035,2026-05-23,Barrancabermeja,7.06530,-73.85470,Equipo Aurora,Completado,72,Pendiente,0,Verificación
+DEM-0036,2026-06-03,Bogotá,4.71100,-74.07210,Equipo Aurora,Completado,52,Parcial,1,Verificación
+DEM-0037,2026-07-10,Inzá,2.55060,-76.06470,Equipo Prisma,En revisión,91,Pendiente,0,Inspección
+DEM-0038,2026-08-17,Popayán,2.44480,-76.61470,Equipo Horizonte,Pendiente,99,Completa,0,Inspección
+DEM-0039,2026-09-24,Garagoa,5.08200,-73.36500,Equipo Nexo,Completado,84,Parcial,1,Inspección
+DEM-0040,2026-10-04,Tunja,5.53530,-73.36780,Equipo Aurora,Completado,92,Pendiente,0,Seguimiento
+DEM-0041,2026-03-11,Bucaramanga,7.11930,-73.12270,Equipo Aurora,Completado,95,Completa,2,Seguimiento
+DEM-0042,2026-04-18,Barrancabermeja,7.06530,-73.85470,Equipo Prisma,En revisión,79,Parcial,1,Seguimiento
+DEM-0043,2026-05-25,Bogotá,4.71100,-74.07210,Equipo Horizonte,En revisión,82,Completa,3,Documentación
+DEM-0044,2026-06-05,Inzá,2.55060,-76.06470,Equipo Nexo,Pendiente,83,Parcial,0,Documentación
+DEM-0045,2026-07-12,Popayán,2.44480,-76.61470,Equipo Aurora,Completado,96,Pendiente,0,Documentación
+DEM-0046,2026-08-19,Garagoa,5.08200,-73.36500,Equipo Aurora,Completado,94,Completa,1,Verificación
+DEM-0047,2026-09-26,Tunja,5.53530,-73.36780,Equipo Prisma,Completado,48,Parcial,2,Verificación
+DEM-0048,2026-10-06,Bucaramanga,7.11930,-73.12270,Equipo Horizonte,En revisión,95,Pendiente,0,Verificación
+DEM-0049,2026-03-13,Barrancabermeja,7.06530,-73.85470,Equipo Nexo,Pendiente,85,Completa,0,Inspección
+DEM-0050,2026-04-20,Bogotá,4.71100,-74.07210,Equipo Aurora,Pendiente,87,Pendiente,2,Inspección
+DEM-0051,2026-05-27,Inzá,2.55060,-76.06470,Equipo Aurora,Completado,75,Completa,3,Inspección
+DEM-0052,2026-06-07,Popayán,2.44480,-76.61470,Equipo Prisma,Completado,99,Parcial,0,Seguimiento
+DEM-0053,2026-07-14,Garagoa,5.08200,-73.36500,Equipo Horizonte,Completado,68,Pendiente,1,Seguimiento
+DEM-0054,2026-08-21,Tunja,5.53530,-73.36780,Equipo Nexo,En revisión,95,Completa,3,Seguimiento
+DEM-0055,2026-09-01,Bucaramanga,7.11930,-73.12270,Equipo Aurora,Pendiente,75,Parcial,2,Documentación
+DEM-0056,2026-10-08,Barrancabermeja,7.06530,-73.85470,Equipo Aurora,Completado,78,Pendiente,2,Documentación
+DEM-0057,2026-03-15,Bogotá,4.71100,-74.07210,Equipo Prisma,Completado,99,Parcial,0,Documentación
+DEM-0058,2026-04-22,Inzá,2.55060,-76.06470,Equipo Horizonte,Completado,99,Pendiente,3,Verificación
+DEM-0059,2026-05-02,Popayán,2.44480,-76.61470,Equipo Nexo,Completado,88,Completa,3,Verificación
+DEM-0060,2026-06-09,Garagoa,5.08200,-73.36500,Equipo Aurora,En revisión,91,Parcial,2,Verificación
+DEM-0061,2026-07-16,Tunja,5.53530,-73.36780,Equipo Aurora,Pendiente,99,Pendiente,0,Inspección
+DEM-0062,2026-08-23,Bucaramanga,7.11930,-73.12270,Equipo Prisma,Completado,82,Completa,3,Inspección
+DEM-0063,2026-09-03,Barrancabermeja,7.06530,-73.85470,Equipo Horizonte,Completado,74,Parcial,0,Inspección
+DEM-0064,2026-10-10,Bogotá,4.71100,-74.07210,Equipo Nexo,Completado,93,Completa,1,Seguimiento
+DEM-0065,2026-03-17,Inzá,2.55060,-76.06470,Equipo Aurora,Completado,68,Parcial,0,Seguimiento
+DEM-0066,2026-04-24,Popayán,2.44480,-76.61470,Equipo Aurora,En revisión,91,Pendiente,0,Seguimiento
+DEM-0067,2026-05-04,Garagoa,5.08200,-73.36500,Equipo Prisma,Pendiente,80,Completa,0,Documentación
+DEM-0068,2026-06-11,Tunja,5.53530,-73.36780,Equipo Horizonte,Completado,98,Parcial,1,Documentación
+DEM-0069,2026-07-18,Bucaramanga,7.11930,-73.12270,Equipo Nexo,Completado,98,Pendiente,0,Documentación
+DEM-0070,2026-08-25,Barrancabermeja,7.06530,-73.85470,Equipo Aurora,Completado,80,Completa,1,Verificación
+DEM-0071,2026-09-05,Bogotá,4.71100,-74.07210,Equipo Aurora,Completado,75,Pendiente,2,Verificación
+DEM-0072,2026-10-12,Inzá,2.55060,-76.06470,Equipo Prisma,En revisión,95,Completa,0,Verificación
+DEM-0073,2026-03-19,Popayán,2.44480,-76.61470,Equipo Horizonte,Pendiente,80,Parcial,0,Inspección
+DEM-0074,2026-04-26,Garagoa,5.08200,-73.36500,Equipo Nexo,Completado,99,Pendiente,1,Inspección
+DEM-0075,2026-05-06,Tunja,5.53530,-73.36780,Equipo Aurora,Completado,71,Completa,2,Inspección
+DEM-0076,2026-06-13,Bucaramanga,7.11930,-73.12270,Equipo Aurora,Completado,86,Parcial,2,Seguimiento
+DEM-0077,2026-07-20,Barrancabermeja,7.06530,-73.85470,Equipo Prisma,En revisión,85,Pendiente,0,Seguimiento
+DEM-0078,2026-08-27,Bogotá,4.71100,-74.07210,Equipo Horizonte,En revisión,83,Parcial,3,Seguimiento
+DEM-0079,2026-09-07,Inzá,2.55060,-76.06470,Equipo Nexo,Pendiente,69,Pendiente,1,Documentación
+DEM-0080,2026-10-14,Popayán,2.44480,-76.61470,Equipo Aurora,Completado,81,Completa,1,Documentación
+DEM-0081,2026-03-21,Garagoa,5.08200,-73.36500,Equipo Aurora,Completado,84,Parcial,0,Documentación
+DEM-0082,2026-04-01,Tunja,5.53530,-73.36780,Equipo Prisma,Completado,86,Pendiente,2,Verificación
+DEM-0083,2026-05-08,Bucaramanga,7.11930,-73.12270,Equipo Horizonte,En revisión,82,Completa,0,Verificación
+DEM-0084,2026-06-15,Barrancabermeja,7.06530,-73.85470,Equipo Nexo,Pendiente,86,Parcial,0,Verificación
+DEM-0085,2026-07-22,Bogotá,4.71100,-74.07210,Equipo Aurora,Pendiente,85,Completa,3,Inspección
+DEM-0086,2026-08-02,Inzá,2.55060,-76.06470,Equipo Aurora,Completado,68,Parcial,2,Inspección
+DEM-0087,2026-09-09,Popayán,2.44480,-76.61470,Equipo Prisma,Completado,82,Pendiente,1,Inspección
+DEM-0088,2026-10-16,Garagoa,5.08200,-73.36500,Equipo Horizonte,Completado,84,Completa,0,Seguimiento
+DEM-0089,2026-03-23,Tunja,5.53530,-73.36780,Equipo Nexo,En revisión,86,Parcial,0,Seguimiento
+DEM-0090,2026-04-03,Bucaramanga,7.11930,-73.12270,Equipo Aurora,Pendiente,73,Pendiente,0,Seguimiento
+DEM-0091,2026-05-10,Barrancabermeja,7.06530,-73.85470,Equipo Aurora,Completado,96,Completa,1,Documentación
+DEM-0092,2026-06-17,Bogotá,4.71100,-74.07210,Equipo Prisma,Completado,71,Pendiente,2,Documentación
+DEM-0093,2026-07-24,Inzá,2.55060,-76.06470,Equipo Horizonte,Completado,95,Completa,3,Documentación
+DEM-0094,2026-08-04,Popayán,2.44480,-76.61470,Equipo Nexo,Completado,95,Parcial,2,Verificación
+DEM-0095,2026-09-11,Garagoa,5.08200,-73.36500,Equipo Aurora,En revisión,65,Pendiente,1,Verificación
+DEM-0096,2026-10-18,Tunja,5.53530,-73.36780,Equipo Aurora,Pendiente,92,Completa,1,Verificación
+DEM-0097,2026-03-25,Bucaramanga,7.11930,-73.12270,Equipo Prisma,Completado,90,Parcial,0,Inspección
+DEM-0098,2026-04-05,Barrancabermeja,7.06530,-73.85470,Equipo Horizonte,Completado,95,Pendiente,3,Inspección
+DEM-0099,2026-05-12,Bogotá,4.71100,-74.07210,Equipo Nexo,Completado,91,Parcial,0,Inspección
+DEM-0100,2026-06-19,Inzá,2.55060,-76.06470,Equipo Aurora,Completado,81,Pendiente,1,Seguimiento
+DEM-0101,2026-07-26,Popayán,2.44480,-76.61470,Equipo Aurora,En revisión,56,Completa,2,Seguimiento
+DEM-0102,2026-08-06,Garagoa,5.08200,-73.36500,Equipo Prisma,Pendiente,99,Parcial,1,Seguimiento
+DEM-0103,2026-09-13,Tunja,5.53530,-73.36780,Equipo Horizonte,Completado,99,Pendiente,1,Documentación
+DEM-0104,2026-10-20,Bucaramanga,7.11930,-73.12270,Equipo Nexo,Completado,96,Completa,3,Documentación
+DEM-0105,2026-03-27,Barrancabermeja,7.06530,-73.85470,Equipo Aurora,Completado,99,Parcial,2,Documentación
+DEM-0106,2026-04-07,Bogotá,4.71100,-74.07210,Equipo Aurora,Completado,61,Completa,0,Verificación
+DEM-0107,2026-05-14,Inzá,2.55060,-76.06470,Equipo Prisma,En revisión,72,Parcial,0,Verificación
+DEM-0108,2026-06-21,Popayán,2.44480,-76.61470,Equipo Horizonte,Pendiente,96,Pendiente,3,Verificación
+DEM-0109,2026-07-01,Garagoa,5.08200,-73.36500,Equipo Nexo,Completado,87,Completa,2,Inspección
+DEM-0110,2026-08-08,Tunja,5.53530,-73.36780,Equipo Aurora,Completado,95,Parcial,0,Inspección
+DEM-0111,2026-09-15,Bucaramanga,7.11930,-73.12270,Equipo Aurora,Completado,78,Pendiente,3,Inspección
+DEM-0112,2026-10-22,Barrancabermeja,7.06530,-73.85470,Equipo Prisma,En revisión,88,Completa,1,Seguimiento
+DEM-0113,2026-03-02,Bogotá,4.71100,-74.07210,Equipo Horizonte,En revisión,75,Pendiente,2,Seguimiento
+DEM-0114,2026-04-09,Inzá,2.55060,-76.06470,Equipo Nexo,Pendiente,58,Completa,0,Seguimiento
+DEM-0115,2026-05-16,Popayán,2.44480,-76.61470,Equipo Aurora,Completado,54,Parcial,0,Documentación
+DEM-0116,2026-06-23,Garagoa,5.08200,-73.36500,Equipo Aurora,Completado,85,Pendiente,2,Documentación
+DEM-0117,2026-07-03,Tunja,5.53530,-73.36780,Equipo Prisma,Completado,83,Completa,0,Documentación
+DEM-0118,2026-08-10,Bucaramanga,7.11930,-73.12270,Equipo Horizonte,En revisión,86,Parcial,0,Verificación
+DEM-0119,2026-09-17,Barrancabermeja,7.06530,-73.85470,Equipo Nexo,Pendiente,92,Pendiente,0,Verificación
+DEM-0120,2026-10-24,Bogotá,4.71100,-74.07210,Equipo Aurora,Pendiente,97,Parcial,0,Verificación
+DEM-0121,2026-03-04,Inzá,2.55060,-76.06470,Equipo Aurora,Completado,80,Pendiente,3,Inspección
+DEM-0122,2026-04-11,Popayán,2.44480,-76.61470,Equipo Prisma,Completado,78,Completa,1,Inspección
+DEM-0123,2026-05-18,Garagoa,5.08200,-73.36500,Equipo Horizonte,Completado,87,Parcial,1,Inspección
+DEM-0124,2026-06-25,Tunja,5.53530,-73.36780,Equipo Nexo,En revisión,78,Pendiente,1,Seguimiento
+DEM-0125,2026-07-05,Bucaramanga,7.11930,-73.12270,Equipo Aurora,Pendiente,87,Completa,1,Seguimiento
+DEM-0126,2026-08-12,Barrancabermeja,7.06530,-73.85470,Equipo Aurora,Completado,83,Parcial,1,Seguimiento
+DEM-0127,2026-09-19,Bogotá,4.71100,-74.07210,Equipo Prisma,Completado,86,Completa,0,Documentación
+DEM-0128,2026-10-26,Inzá,2.55060,-76.06470,Equipo Horizonte,Completado,91,Parcial,1,Documentación
+DEM-0129,2026-03-06,Popayán,2.44480,-76.61470,Equipo Nexo,Completado,99,Pendiente,0,Documentación
+DEM-0130,2026-04-13,Garagoa,5.08200,-73.36500,Equipo Aurora,En revisión,75,Completa,0,Verificación
+DEM-0131,2026-05-20,Tunja,5.53530,-73.36780,Equipo Aurora,Pendiente,78,Parcial,1,Verificación
+DEM-0132,2026-06-27,Bucaramanga,7.11930,-73.12270,Equipo Prisma,Completado,83,Pendiente,3,Verificación
+DEM-0133,2026-07-07,Barrancabermeja,7.06530,-73.85470,Equipo Horizonte,Completado,82,Completa,0,Inspección
+DEM-0134,2026-08-14,Bogotá,4.71100,-74.07210,Equipo Nexo,Completado,69,Pendiente,0,Inspección
+DEM-0135,2026-09-21,Inzá,2.55060,-76.06470,Equipo Aurora,Completado,87,Completa,1,Inspección
+DEM-0136,2026-10-01,Popayán,2.44480,-76.61470,Equipo Aurora,En revisión,88,Parcial,3,Seguimiento
+DEM-0137,2026-03-08,Garagoa,5.08200,-73.36500,Equipo Prisma,Pendiente,89,Pendiente,0,Seguimiento
+DEM-0138,2026-04-15,Tunja,5.53530,-73.36780,Equipo Horizonte,Completado,86,Completa,0,Seguimiento
+DEM-0139,2026-05-22,Bucaramanga,7.11930,-73.12270,Equipo Nexo,Completado,87,Parcial,0,Documentación
+DEM-0140,2026-06-02,Barrancabermeja,7.06530,-73.85470,Equipo Aurora,Completado,91,Pendiente,1,Documentación
+DEM-0141,2026-07-09,Bogotá,4.71100,-74.07210,Equipo Aurora,Completado,73,Parcial,1,Documentación
+DEM-0142,2026-08-16,Inzá,2.55060,-76.06470,Equipo Prisma,En revisión,91,Pendiente,0,Verificación
+DEM-0143,2026-09-23,Popayán,2.44480,-76.61470,Equipo Horizonte,Pendiente,91,Completa,2,Verificación
+DEM-0144,2026-10-03,Garagoa,5.08200,-73.36500,Equipo Nexo,Completado,78,Parcial,0,Verificación
+DEM-0145,2026-03-10,Tunja,5.53530,-73.36780,Equipo Aurora,Completado,70,Pendiente,0,Inspección
+DEM-0146,2026-04-17,Bucaramanga,7.11930,-73.12270,Equipo Aurora,Completado,76,Completa,1,Inspección
+DEM-0147,2026-05-24,Barrancabermeja,7.06530,-73.85470,Equipo Prisma,En revisión,86,Parcial,0,Inspección

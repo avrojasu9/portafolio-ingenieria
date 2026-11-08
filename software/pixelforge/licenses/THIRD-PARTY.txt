@@ -1,0 +1,5 @@
+PixelForge video uses Mediabunny 1.64.0, Mozilla Public License 2.0.
+Unmodified library source: https://github.com/Vanilagy/mediabunny
+Exact npm distribution including source: https://registry.npmjs.org/mediabunny/-/mediabunny-1.64.0.tgz
+License: mediabunny.txt
+FreeCut is an architectural reference; no FreeCut source code or branding is included.
